@@ -7,3 +7,6 @@
 [Columbia University, Climate School](https://www.climate.columbia.edu/)
 
 [Washington University in St. Louis](https://washu.edu/)
+
+### Professional Interests
+Professional interests include: climate adaptation, climate migration, climate displacement, disaster management.
